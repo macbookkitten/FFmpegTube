@@ -1,3 +1,18 @@
 downloads/
 
+# Python cache / artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
 
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
