@@ -1,23 +1,27 @@
-## YouTube Downloader CLI
+## FFmpegTube
 
-Simple command-line tool to download the highest quality video from YouTube using `yt-dlp`.
+Simple command‑line tool to download the highest quality video from YouTube using `yt-dlp` and save it as an `.mp4` file.
 
-### Setup
+### Requirements
 
-1. **Create / activate a virtual environment** (optional but recommended).
-2. **Install dependencies**:
+- Python 3.10+
+- `ffmpeg` available on your system `PATH`
+
+### Installation
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### Usage
+### Basic usage
 
-Basic usage (downloads to a `downloads` folder in the project directory):
+Download a single video to the default `downloads` folder in the project directory:
 
 ```bash
 python main.py "https://www.youtube.com/watch?v=VIDEO_ID"
 ```
+
+### Advanced usage
 
 Specify a custom output folder:
 
@@ -25,9 +29,8 @@ Specify a custom output folder:
 python main.py "https://www.youtube.com/watch?v=VIDEO_ID" -o "H:/Videos"
 ```
 
-The script will:
+### Notes
 
-- Download the **best available video + audio**.
-- Save as an `.mp4` file named after the video title.
-
+- The `downloads` folder is ignored by Git and is safe to use for temporary files.
+- The script tries to get the best combined video + audio stream available.
 
